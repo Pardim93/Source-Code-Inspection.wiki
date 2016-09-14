@@ -1,1 +1,1 @@
-Estes diagramas estão descrito no documento principal do program.
+Ticket Machine é um projeto fictício usado para o aprendizado de controle de versão.
